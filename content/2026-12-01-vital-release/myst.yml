@@ -1,0 +1,21 @@
+version: 1
+extends:
+  - ../convergence.yml
+project:
+  # Links this folder to its Curvenote submission: never change it once submitted.
+  id: 20176793-961d-40f8-b41b-33659a565d7e
+  title: 'VIT^L 1.0 is out and open for comment'
+  description: The framework for verifiable, reusable research has its first full release. Read it, add your comments, and join the first community discussion on December 8.
+  date: 2026-12-01
+  authors:
+    - michele
+    - katie
+  tags:
+    - vital
+    - open-science
+    - convergence
+  # The banner shows under the post header and is the share image; the thumbnail is the listing card.
+  banner: intro.svg
+  thumbnail: intro.png
+  toc:
+    - file: index.md

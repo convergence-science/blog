@@ -13,6 +13,14 @@ project:
     # Relative to each post's folder (content/<post>/), not this file. The {cta} directive.
     - ../../plugins/cta.mjs
   contributors:
+    - id: michele
+      name: Michele Avissar-Whiting
+      affiliations:
+        - id: HHMI
+    - id: katie
+      name: Katie Corker
+      affiliations:
+        - id: asapbio
     - id: kristen
       name: Kristen Ratan
       affiliations:
@@ -29,6 +37,14 @@ project:
         - id: csf
         - id: curvenote
   affiliations:
+    - id: HHMI
+      name: HHMI
+      ror: https://ror.org/006w34k90
+      url: https://www.hhmi.org/
+    - id: asapbio
+      name: ASAPbio
+      ror: https://ror.org/05k4vg494
+      url: https://asapbio.org/
     - id: nasem-aios
       name: US National Academies Roundtable on Aligning Incentives for Open Science
     - id: csf

@@ -20,9 +20,9 @@ From these efforts, we have launched a new conference for the broader open scien
 
 Modern research happens mostly in the digital space yet is still communicated through a static narrative, which is a relic of the predigital era and is often lacking any links to the underlying data, code, and methods Researchers often write the narrative last, so the material that would let someone verify or reuse the work ends up in supplementary files, or nowhere. Researchers know that the system rewards the finished article and sharing work more comprehensively isn't rewarded or made easy. But the stakes have changed. AI is speeding up the production of new results by carrying out parts of the research process, from generating hypotheses and running experiments to analysing data and writing up findings. But producing results isn't the same as verifying them and integrating them into the collective understanding that drives breakthroughs.
 
-## Seven properties, one framework
+## Seven principles, one framework
 
-Our answer is a set of properties research communication should have:
+Our answer is a set of principles research communication should have:
 
 - **Versioned.** Work is released as labeled, identifiable versions, so its development and corrections are visible.
 - **Interoperable.** Outputs and their metadata follow open standards and move between platforms without losing context.
@@ -42,7 +42,7 @@ Join us **June 16–18, 2027** in Montreal for a three-day conference to transfo
 
 ## What VIT^L is not
 
-VIT^L properties don't guarantee good research. The framework doesn't promise rigor or integrity; it describes the conditions under which those qualities can be seen, verified, and rewarded. It also isn't a rebrand of open science, which represents a much broader umbrella. VIT^L describes what open research needs to look like to be useful now that AI is part of how research gets read and built on.
+VIT^L principles don't guarantee good research. The framework doesn't promise rigor or integrity; it describes the conditions under which those qualities can be seen, verified, and rewarded. It also isn't a rebrand of open science, which represents a much broader umbrella. VIT^L describes what open research needs to look like to be useful now that AI is part of how research gets read and built on.
 
 ## Share earlier, in logical chunks, with versions
 
