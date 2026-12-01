@@ -15,15 +15,20 @@ project:
   contributors:
     - id: michele
       name: Michele Avissar-Whiting
+      orcid: 0000-0003-0030-3135
       affiliations:
         - id: HHMI
     - id: katie
       name: Katie Corker
+      orcid: 0000-0002-7971-1678
       affiliations:
         - id: asapbio
     - id: kristen
       name: Kristen Ratan
+      orcid: 0000-0001-9697-0367
       affiliations:
+        - id: rapid-science
+        - id: icor
         - id: nasem-aios
     - id: nasem-aios-collaboratives
       name: Contributors to the NASEM Roundtable Action Collaboratives
@@ -45,6 +50,10 @@ project:
       name: ASAPbio
       ror: https://ror.org/05k4vg494
       url: https://asapbio.org/
+    - id: rapid-science
+      name: Rapid Science
+    - id: icor
+      name: ICOR
     - id: nasem-aios
       name: US National Academies Roundtable on Aligning Incentives for Open Science
     - id: csf
