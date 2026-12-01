@@ -15,7 +15,7 @@ project:
     - open-science
     - convergence
   # The banner shows under the post header and is the share image; the thumbnail is the listing card.
-  banner: intro.svg
+  banner: intro.png
   thumbnail: intro.png
   toc:
     - file: index.md
